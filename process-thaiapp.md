@@ -200,7 +200,7 @@ https://thaiapp.github.io/generator/
 https://thaiapp.github.io/video/to-gif/
 https://thaiapp.github.io/generator/qr-code/wifi/
 https://thaiapp.github.io/generator/qr-code/facebook-app/
-https://thaiapp.github.io/generator/qr-code/youtube-app/  -- belum submit
+https://thaiapp.github.io/generator/qr-code/youtube-app/  
  
 24 November 2026
 https://thaiapp.github.io/generator/qr-code/
@@ -209,15 +209,15 @@ https://thaiapp.github.io/mysql-syntax-check/
 
 25 November 2026
 https://thaiapp.github.io/generator/qr-code/twitter-app/
-https://thaiapp.github.io/email-html/
-https://thaiapp.github.io/generator/qr-code/instagram-app/
+https://thaiapp.github.io/email-html/ 
+https://thaiapp.github.io/generator/qr-code/instagram-app/ 
 https://thaiapp.github.io/symbol/mashup/
 https://thaiapp.github.io/ruler/
 https://thaiapp.github.io/facebook-symbols/
 https://thaiapp.github.io/transit-maps/
 
 26 November 2026
-https://thaiapp.github.io/video/
+https://thaiapp.github.io/video/ -- belum submit
 https://thaiapp.github.io/symbol/
 https://thaiapp.github.io/php-syntax-check/
 https://thaiapp.github.io/time-now/
@@ -230,9 +230,15 @@ https://thaiapp.github.io/minify/yui-compressor/
 https://thaiapp.github.io/minify/closure-compiler/
 
 28 November 2026
-http://localhost:1313/minify/
-http://localhost:1313/json/validator/
-http://localhost:1313/formatter/
-http://localhost:1313/formatter/html/
+https://thaiapp.github.io/minify/
+https://thaiapp.github.io/json/validator/
+https://thaiapp.github.io/formatter/
+https://thaiapp.github.io/formatter/html/
 
 29 November 2026
+http://localhost:1313/json/
+http://localhost:1313/json/formatter/
+http://localhost:1313/formatter/css/
+http://localhost:1313/time/trading/asx/
+
+30 November 2026
