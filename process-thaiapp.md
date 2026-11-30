@@ -236,9 +236,13 @@ https://thaiapp.github.io/formatter/
 https://thaiapp.github.io/formatter/html/
 
 29 November 2026
-http://localhost:1313/json/
-http://localhost:1313/json/formatter/
-http://localhost:1313/formatter/css/
-http://localhost:1313/time/trading/asx/
+https://thaiapp.github.io/json/
+https://thaiapp.github.io/json/formatter/
+https://thaiapp.github.io/formatter/css/
+https://thaiapp.github.io/time/trading/asx/
 
 30 November 2026
+http://localhost:1313/formatter/js/
+http://localhost:1313/time/trading/nzx/
+http://localhost:1313/time/trading/jpx/
+http://localhost:1313/time/trading/cn/
