@@ -1,5 +1,5 @@
 baseURL = "https://thaiapp.github.io/"
-languageCode = "th"
+locale = "th"
 defaultContentLanguage = "th"
 title = "Prasslina"
 enableRobotsTXT = true
@@ -9,8 +9,8 @@ pluralizeListTitles = false
 timeZone = "Asia/Bangkok"
 
 [languages.th]
-languageName = "ไทย"
-languageCode = "th"
+label = "ไทย"
+locale = "th"
 weight = 1
 
 [taxonomies]

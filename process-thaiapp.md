@@ -248,8 +248,9 @@ https://thaiapp.github.io/time/trading/jpx/
 https://thaiapp.github.io/time/trading/cn/
 
 1 Desember 2026
-http://localhost:1313/time/trading/krx/
-http://localhost:1313/time/trading/hkex/
-http://localhost:1313/time/trading/twse/
-http://localhost:1313/time/trading/sgx/
+https://thaiapp.github.io/time/trading/krx/
+https://thaiapp.github.io/time/trading/hkex/
+https://thaiapp.github.io/time/trading/twse/
+https://thaiapp.github.io/time/trading/sgx/
 
+2 Desember 2026
