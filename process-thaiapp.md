@@ -217,14 +217,14 @@ https://thaiapp.github.io/facebook-symbols/
 https://thaiapp.github.io/transit-maps/
 
 26 November 2026
-https://thaiapp.github.io/video/ -- belum submit
+https://thaiapp.github.io/video/ 
 https://thaiapp.github.io/symbol/
 https://thaiapp.github.io/php-syntax-check/
 https://thaiapp.github.io/time-now/
 https://thaiapp.github.io/time-now/all/
 
 27 November 2026
-https://thaiapp.github.io/regex-tester/
+https://thaiapp.github.io/regex-tester/ -- belum submit
 https://thaiapp.github.io/text-diff/
 https://thaiapp.github.io/minify/yui-compressor/
 https://thaiapp.github.io/minify/closure-compiler/
@@ -242,7 +242,14 @@ https://thaiapp.github.io/formatter/css/
 https://thaiapp.github.io/time/trading/asx/
 
 30 November 2026
-http://localhost:1313/formatter/js/
-http://localhost:1313/time/trading/nzx/
-http://localhost:1313/time/trading/jpx/
-http://localhost:1313/time/trading/cn/
+https://thaiapp.github.io/formatter/js/
+https://thaiapp.github.io/time/trading/nzx/
+https://thaiapp.github.io/time/trading/jpx/
+https://thaiapp.github.io/time/trading/cn/
+
+1 Desember 2026
+http://localhost:1313/time/trading/krx/
+http://localhost:1313/time/trading/hkex/
+http://localhost:1313/time/trading/twse/
+http://localhost:1313/time/trading/sgx/
+
