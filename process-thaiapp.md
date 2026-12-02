@@ -224,7 +224,7 @@ https://thaiapp.github.io/time-now/
 https://thaiapp.github.io/time-now/all/
 
 27 November 2026
-https://thaiapp.github.io/regex-tester/ -- belum submit
+https://thaiapp.github.io/regex-tester/ 
 https://thaiapp.github.io/text-diff/
 https://thaiapp.github.io/minify/yui-compressor/
 https://thaiapp.github.io/minify/closure-compiler/
@@ -232,7 +232,7 @@ https://thaiapp.github.io/minify/closure-compiler/
 28 November 2026
 https://thaiapp.github.io/minify/
 https://thaiapp.github.io/json/validator/
-https://thaiapp.github.io/formatter/
+https://thaiapp.github.io/formatter/ -- belum submit
 https://thaiapp.github.io/formatter/html/
 
 29 November 2026
@@ -254,3 +254,7 @@ https://thaiapp.github.io/time/trading/twse/
 https://thaiapp.github.io/time/trading/sgx/
 
 2 Desember 2026
+http://localhost:1313/time/trading/pse/
+http://localhost:1313/time/trading/idx/
+
+3 November 2026
