@@ -232,7 +232,7 @@ https://thaiapp.github.io/minify/closure-compiler/
 28 November 2026
 https://thaiapp.github.io/minify/
 https://thaiapp.github.io/json/validator/
-https://thaiapp.github.io/formatter/ -- belum submit
+https://thaiapp.github.io/formatter/ 
 https://thaiapp.github.io/formatter/html/
 
 29 November 2026
@@ -248,13 +248,18 @@ https://thaiapp.github.io/time/trading/jpx/
 https://thaiapp.github.io/time/trading/cn/
 
 1 Desember 2026
-https://thaiapp.github.io/time/trading/krx/
+https://thaiapp.github.io/time/trading/krx/ -- belum submit
 https://thaiapp.github.io/time/trading/hkex/
 https://thaiapp.github.io/time/trading/twse/
 https://thaiapp.github.io/time/trading/sgx/
 
 2 Desember 2026
-http://localhost:1313/time/trading/pse/
-http://localhost:1313/time/trading/idx/
+https://thaiapp.github.io/time/trading/pse/
+https://thaiapp.github.io/time/trading/idx/
 
 3 November 2026
+http://localhost:1313/time/trading/bursa/
+http://localhost:1313/time/trading/set/
+http://localhost:1313/time/trading/dse/
+http://localhost:1313/time/trading/nse/
+
