@@ -248,7 +248,7 @@ https://thaiapp.github.io/time/trading/jpx/
 https://thaiapp.github.io/time/trading/cn/
 
 1 Desember 2026
-https://thaiapp.github.io/time/trading/krx/ -- belum submit
+https://thaiapp.github.io/time/trading/krx/ 
 https://thaiapp.github.io/time/trading/hkex/
 https://thaiapp.github.io/time/trading/twse/
 https://thaiapp.github.io/time/trading/sgx/
@@ -257,9 +257,13 @@ https://thaiapp.github.io/time/trading/sgx/
 https://thaiapp.github.io/time/trading/pse/
 https://thaiapp.github.io/time/trading/idx/
 
-3 November 2026
-http://localhost:1313/time/trading/bursa/
-http://localhost:1313/time/trading/set/
-http://localhost:1313/time/trading/dse/
-http://localhost:1313/time/trading/nse/
+3 Desember 2026
+https://thaiapp.github.io/time/trading/bursa/ -- belum submit
+https://thaiapp.github.io/time/trading/set/
+https://thaiapp.github.io/time/trading/dse/
+https://thaiapp.github.io/time/trading/nse/
 
+4 Desember 2026
+http://localhost:1313/time/trading/hose/
+
+5 Desember 2026
