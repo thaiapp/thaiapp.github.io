@@ -267,10 +267,17 @@ https://thaiapp.github.io/time/trading/nse/
 https://thaiapp.github.io/time/trading/hose/
 
 5 Desember 2026
-https://thaiapp.github.io/time/trading/psx/ -- belum submit
+https://thaiapp.github.io/time/trading/psx/ 
 https://thaiapp.github.io/time/trading/tse/
 
 7 Desember 2026
-http://localhost:1313/time/trading/tadawul/
-http://localhost:1313/time/trading/uae/
-http://localhost:1313/time/trading/moex/
+https://thaiapp.github.io/time/trading/tadawul/
+https://thaiapp.github.io/time/trading/uae/
+https://thaiapp.github.io/time/trading/moex/
+
+8 Desember 2026
+http://localhost:1313/time/trading/tase/  -- belum submit
+http://localhost:1313/time/trading/egx/
+http://localhost:1313/time/trading/bist/
+
+9 Desember 2026
