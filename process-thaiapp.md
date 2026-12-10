@@ -276,14 +276,17 @@ https://thaiapp.github.io/time/trading/uae/
 https://thaiapp.github.io/time/trading/moex/
 
 8 Desember 2026
-https://thaiapp.github.io/time/trading/tase/  -- belum submit
+https://thaiapp.github.io/time/trading/tase/  
 https://thaiapp.github.io/time/trading/egx/
 https://thaiapp.github.io/time/trading/bist/
 
 9 Desember 2026
-http://localhost:1313/time/trading/athex/
-http://localhost:1313/time/trading/bvb/
-http://localhost:1313/time/trading/jse/
-http://localhost:1313/time/trading/helsinki/
+https://thaiapp.github.io/time/trading/athex/
+https://thaiapp.github.io/time/trading/bvb/
+https://thaiapp.github.io/time/trading/jse/
+https://thaiapp.github.io/time/trading/helsinki/
 
 10 Desember 2026
+http://localhost:1313/time/trading/stockholm/  -- belum submit
+http://localhost:1313/time/trading/copenhagen/
+http://localhost:1313/time/trading/xetra/
