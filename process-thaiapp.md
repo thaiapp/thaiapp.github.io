@@ -287,13 +287,17 @@ https://thaiapp.github.io/time/trading/jse/
 https://thaiapp.github.io/time/trading/helsinki/
 
 10 Desember 2026
-https://thaiapp.github.io/time/trading/stockholm/  -- belum submit
+https://thaiapp.github.io/time/trading/stockholm/  
 https://thaiapp.github.io/time/trading/copenhagen/
 https://thaiapp.github.io/time/trading/xetra/
 
 11 Desember 2026
-http://localhost:1313/time/trading/six/
-http://localhost:1313/time/trading/euronext/
-http://localhost:1313/time/trading/milan/
+https://thaiapp.github.io/time/trading/six/
+https://thaiapp.github.io/time/trading/euronext/
+https://thaiapp.github.io/time/trading/milan/
 
 12 Desember 2026
+http://localhost:1313/time/trading/bme/ -- belum submit
+http://localhost:1313/time/trading/gpw/
+
+13 Desember 2026
