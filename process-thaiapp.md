@@ -297,9 +297,12 @@ https://thaiapp.github.io/time/trading/euronext/
 https://thaiapp.github.io/time/trading/milan/
 
 12 Desember 2026
-https://thaiapp.github.io/time/trading/bme/ -- belum submit
+https://thaiapp.github.io/time/trading/bme/ 
 https://thaiapp.github.io/time/trading/gpw/
 
 13 Desember 2026
-http://localhost:1313/time/trading/pra/
-http://localhost:1313/time/trading/bet/
+https://thaiapp.github.io/time/trading/pra/
+https://thaiapp.github.io/time/trading/bet/
+
+14 Desember 2026
+  -- belum submit
