@@ -305,4 +305,8 @@ https://thaiapp.github.io/time/trading/pra/
 https://thaiapp.github.io/time/trading/bet/
 
 14 Desember 2026
-  -- belum submit
+https://thaiapp.github.io/time/trading/oslo/  -- belum submit
+https://thaiapp.github.io/time/trading/dublin/
+
+15 Desember 2026
+http://localhost:1313/time/trading/lse/
