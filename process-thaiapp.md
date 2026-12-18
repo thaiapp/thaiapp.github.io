@@ -316,8 +316,13 @@ https://thaiapp.github.io/time/trading/b3/
 https://thaiapp.github.io/time/trading/us/
 
 17 Desember 2026
-http://localhost:1313/time/trading/tsx/  -- belum submit
-http://localhost:1313/time/trading/bmv/
+https://thaiapp.github.io/time/trading/tsx/  -- belum submit
+https://thaiapp.github.io/time/trading/bmv/
 
+18 Desember 2026
+http://localhost:1313/emoji/list/activities/
+http://localhost:1313/emoji/list/aesthetic/
+
+19 Desember 2026
 
 
