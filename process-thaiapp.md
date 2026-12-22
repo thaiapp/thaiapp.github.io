@@ -328,6 +328,14 @@ https://thaiapp.github.io/emoji/list/angel/  -- belum submit
 https://thaiapp.github.io/emoji/list/angry/
 
 21 Desember 2026
-http://localhost:1313/emoji/list/animals-nature/
-http://localhost:1313/emoji/list/animals/
+https://thaiapp.github.io/emoji/list/animals-nature/
+https://thaiapp.github.io/emoji/list/animals/
 
+22 Desember 2026
+http://localhost:1313/emoji/list/apple/
+http://localhost:1313/emoji/list/arrow/
+http://localhost:1313/emoji/list/baby/
+http://localhost:1313/emoji/list/bear/
+http://localhost:1313/emoji/list/birthday/
+
+23 Desember 2026
