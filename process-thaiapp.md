@@ -324,7 +324,7 @@ https://thaiapp.github.io/emoji/list/activities/
 https://thaiapp.github.io/emoji/list/aesthetic/
 
 19 Desember 2026
-https://thaiapp.github.io/emoji/list/angel/  -- belum submit
+https://thaiapp.github.io/emoji/list/angel/  
 https://thaiapp.github.io/emoji/list/angry/
 
 21 Desember 2026
@@ -332,10 +332,18 @@ https://thaiapp.github.io/emoji/list/animals-nature/
 https://thaiapp.github.io/emoji/list/animals/
 
 22 Desember 2026
-http://localhost:1313/emoji/list/apple/
-http://localhost:1313/emoji/list/arrow/
-http://localhost:1313/emoji/list/baby/
-http://localhost:1313/emoji/list/bear/
-http://localhost:1313/emoji/list/birthday/
+https://thaiapp.github.io/emoji/list/apple/
+https://thaiapp.github.io/emoji/list/arrow/
+https://thaiapp.github.io/emoji/list/baby/
+https://thaiapp.github.io/emoji/list/bear/
+https://thaiapp.github.io/emoji/list/birthday/
 
 23 Desember 2026
+http://localhost:1313/emoji/list/black/  -- belum submit
+http://localhost:1313/emoji/list/blue/
+http://localhost:1313/emoji/list/book/
+http://localhost:1313/emoji/list/bullet-point/
+http://localhost:1313/emoji/list/cake/
+
+24 Desember 2026
+
