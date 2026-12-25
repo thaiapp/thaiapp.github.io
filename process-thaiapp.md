@@ -339,18 +339,25 @@ https://thaiapp.github.io/emoji/list/bear/
 https://thaiapp.github.io/emoji/list/birthday/
 
 23 Desember 2026
-https://thaiapp.github.io/emoji/list/black/  -- belum submit
+https://thaiapp.github.io/emoji/list/black/  
 https://thaiapp.github.io/emoji/list/blue/
 https://thaiapp.github.io/emoji/list/book/
 https://thaiapp.github.io/emoji/list/bullet-point/
 https://thaiapp.github.io/emoji/list/cake/
 
 24 Desember 2026
-http://localhost:1313/emoji/list/camera/
-http://localhost:1313/emoji/list/car/
-http://localhost:1313/emoji/list/cat/
-http://localhost:1313/emoji/list/check-mark/
-http://localhost:1313/emoji/list/christmas/
+https://thaiapp.github.io/emoji/list/camera/
+https://thaiapp.github.io/emoji/list/car/
+https://thaiapp.github.io/emoji/list/cat/
+https://thaiapp.github.io/emoji/list/check-mark/
+https://thaiapp.github.io/emoji/list/christmas/
 
 25 Desember 2026
+http://localhost:1313/emoji/list/circle/  -- belum submit
+http://localhost:1313/emoji/list/confused/
+http://localhost:1313/emoji/list/constellation/
+http://localhost:1313/emoji/list/cool/
+http://localhost:1313/emoji/list/crown/
+
+26 Desember 2026
 
